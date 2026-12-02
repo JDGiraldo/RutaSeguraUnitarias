@@ -1,8 +1,8 @@
 
 # Estudiantes
-Camila Cuervo
-Yurany Andrea Bedoya
-Juan Diego Giraldo Gómez
+## Camila Cuervo
+## Yurany Andrea Bedoya
+## Juan Diego Giraldo Gómez
 
 # RutaSegura · Código base del taller de pruebas (ASCAS12)
 
