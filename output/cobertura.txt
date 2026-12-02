@@ -1,0 +1,56 @@
+
+> rutasegura-base@1.0.0 test
+> jest --runInBand --runTestsByPath tests/tarifas.test.ts --coverage --collectCoverageFrom=src/dominio/tarifas.ts --colors=false
+
+PASS tests/tarifas.test.ts
+  Tarifas por tipo de cliente
+    √ ESTUDIANTE de 24 años paga 85000 (2 ms)
+    √ ESTUDIANTE de 25 años paga 85000
+    √ ESTUDIANTE de 26 años paga 100000
+    √ ADULTO_MAYOR de 61 años paga 100000 (1 ms)
+    √ ADULTO_MAYOR de 62 años paga 70000
+    √ ADULTO_MAYOR de 63 años paga 70000
+    √ REGULAR de 25 años paga 100000
+    √ REGULAR de 63 años paga 100000
+    √ FRECUENTE de 25 años paga 90000
+    √ FRECUENTE de 63 años paga 90000
+  Calendario y anticipación
+    √ viaje el 1 de febrero paga 100000
+    √ viaje el 2 de febrero paga 100000
+    √ viaje el 3 de febrero paga 100000
+    √ viaje el 4 de febrero paga 100000
+    √ viaje el 5 de febrero paga 120000
+    √ viaje el 6 de febrero paga 100000
+    √ viaje el 7 de febrero paga 120000
+    √ viaje el 15 de febrero paga 100000
+    √ viaje el 16 de febrero paga 95000
+    √ viaje el 17 de febrero paga 95000
+    √ rechaza el día anterior (20 ms)
+    √ día 1 con hora anterior a la de compra
+    √ día 16 con hora anterior a la de compra
+  Base, redondeo y cupón
+    √ rechaza base -1 (1 ms)
+    √ rechaza base 0 (1 ms)
+    √ base 1 con cupón undefined paga 0
+    √ base 10049 con cupón undefined paga 10000
+    √ base 10050 con cupón undefined paga 10100
+    √ base 10051 con cupón undefined paga 10100
+    √ base 100000 con cupón OTRO paga 100000 (1 ms)
+    √ base 100000 con cupón RUTA10 paga 90000
+    √ base 19800 con cupón RUTA10 paga 9900
+    √ base 20000 con cupón RUTA10 paga 10000
+    √ base 20200 con cupón RUTA10 paga 10200
+    √ base 10001 con cupón RUTA10 paga 5100
+    √ estudiante con anticipación, recargo del viernes y cupón
+
+------------|---------|----------|---------|---------|-------------------
+File        | % Stmts | % Branch | % Funcs | % Lines | Uncovered Line #s 
+------------|---------|----------|---------|---------|-------------------
+All files   |     100 |    94.11 |     100 |     100 |                   
+ tarifas.ts |     100 |    94.11 |     100 |     100 | 8                 
+------------|---------|----------|---------|---------|-------------------
+Test Suites: 1 passed, 1 total
+Tests:       36 passed, 36 total
+Snapshots:   0 total
+Time:        1.709 s, estimated 2 s
+Ran all test suites within paths "tests/tarifas.test.ts".
