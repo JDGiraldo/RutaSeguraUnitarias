@@ -1,3 +1,9 @@
+
+# Estudiantes
+Camila Cuervo
+Yurany Andrea Bedoya
+Juan Diego Giraldo Gómez
+
 # RutaSegura · Código base del taller de pruebas (ASCAS12)
 
 RutaSegura es una plataforma de venta de tiquetes de bus intermunicipal. Este repositorio es el **sistema bajo prueba** común para todos los grupos del taller. Ustedes **no tienen que construir la aplicación**: deben probarla según el enunciado que les correspondió.
@@ -108,6 +114,20 @@ npm run test:cov    # con reporte de cobertura en coverage/
 
 Las funciones de `src/dominio` son puras: no necesitan base de datos ni red. Impórtenlas directamente (vea `tests/ejemplo.test.ts`).
 
+
+
+## Pruebas unitarias de tarifas
+
+Desde la raíz del repositorio, con Node.js y npm:
+
+```bash
+npm install
+npm test -- --runInBand --runTestsByPath tests/tarifas.test.ts --coverage --collectCoverageFrom=src/dominio/tarifas.ts
+```
+
+Los 36 casos fijan la fecha de compra y se ejecutan sin servicios externos. Jest imprime la cobertura del módulo y genera la vista HTML en `coverage/index.html`. Consulte el [reporte de ejecución](output/cobertura.txt) y el [informe de diseño y defectos](informe-tarifas.pdf).
+
+
 ### Pruebas de integración
 
 1. Prepare la base de pruebas (una sola vez, o cada vez que quiera dejarla limpia):
@@ -150,3 +170,4 @@ Las funciones de `src/dominio` son puras: no necesitan base de datos ni red. Imp
 
 - No modifiquen `src/` salvo para corregir defectos que hayan documentado, y solo si su enunciado lo pide.
 - Las pruebas deben poder ejecutarse con los comandos de este README (o los que ustedes documenten en su propio README).
+
